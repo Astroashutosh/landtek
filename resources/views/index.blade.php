@@ -271,184 +271,107 @@ $about = cms_section('home','text','About');
 					</div>
 				</div>
 			</div>
-			<div class="elementor-element elementor-element-53a4037 loans e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-parent"
-				data-id="53a4037" data-element_type="container" id="loans"
-				data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
-				<div class="e-con-inner">
-					<div class="elementor-element  e-active active-tab elementor-element-214ee24 e-n-tabs-mobile elementor-widget elementor-widget-n-tabs"
-						data-id="214ee24" data-element_type="widget"
-						data-settings="{&quot;horizontal_scroll&quot;:&quot;enable&quot;}"
-						data-widget_type="nested-tabs.default">
-						<div class="e-n-tabs" data-widget-number="34926116"
-							aria-label="Tabs. Open items with Enter or Space, close with Escape and navigate using the Arrow keys.">
-							<div class="e-n-tabs-heading" role="tablist">
-								<button id="e-n-tab-title-349261161" data-tab-title-id="e-n-tab-title-349261161"
-									class="e-n-tab-title elementor-animation-shrink  active-tab" aria-selected="true"
-									data-tab-index="1" role="tab" tabindex="0" aria-controls="e-n-tab-content-349261161"
-									style="--n-tabs-title-order: 1;">
-									<span class="e-n-tab-title-text">
-										Personal Loans </span>
-								</button>
-								<button id="e-n-tab-title-349261162" data-tab-title-id="e-n-tab-title-349261162"
-									class="e-n-tab-title elementor-animation-shrink" aria-selected="false"
-									data-tab-index="2" role="tab" tabindex="-1"
-									aria-controls="e-n-tab-content-349261162" style="--n-tabs-title-order: 2;">
-									<span class="e-n-tab-title-text">
-										Auto Refinancing </span>
-								</button>
-								<button id="e-n-tab-title-349261163" data-tab-title-id="e-n-tab-title-349261163"
-									class="e-n-tab-title elementor-animation-shrink" aria-selected="false"
-									data-tab-index="3" role="tab" tabindex="-1"
-									aria-controls="e-n-tab-content-349261163" style="--n-tabs-title-order: 3;">
-									<span class="e-n-tab-title-text">
-										Banking </span>
-								</button>
-							</div>
-							<div class="e-n-tabs-content">
-								<div id="e-n-tab-content-349261161" role="tabpanel"
-									aria-labelledby="e-n-tab-title-349261161" data-tab-index="1"
-									style="--n-tabs-title-order: 1;"
-									class="e-active elementor-element elementor-element-6b76d12 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child"
-									data-id="6b76d12" data-element_type="container">
-									<div class="elementor-element elementor-element-3e12ff0 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child"
-										data-id="3e12ff0" data-element_type="container">
-										<div class="elementor-element elementor-element-bfce282 elementor-widget elementor-widget-image"
-											data-id="bfce282" data-element_type="widget"
-											data-widget_type="image.default">
-											<img fetchpriority="high" decoding="async" width="1000" height="667"
-												src="wp-content/uploads/2025/12/5198.jpg"
-												class="attachment-large size-large wp-image-425" alt=""
-												srcset="https://steelblue-pony-610869.hostingersite.com/wp-content/uploads/2025/12/5198.jpg 1000w, https://steelblue-pony-610869.hostingersite.com/wp-content/uploads/2025/12/5198-300x200.jpg 300w, https://steelblue-pony-610869.hostingersite.com/wp-content/uploads/2025/12/5198-768x512.jpg 768w"
-												sizes="(max-width: 1000px) 100vw, 1000px" />
-										</div>
-									</div>
-									<div class="elementor-element elementor-element-df41dec e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child"
-										data-id="df41dec" data-element_type="container">
-										<div class="elementor-element elementor-element-9d83670 elementor-widget elementor-widget-heading"
-											data-id="9d83670" data-element_type="widget"
-											data-widget_type="heading.default">
-											<h2 class="elementor-heading-title elementor-size-default">Up to $60,000 in
-												just a few clicks</h2>
-										</div>
-										<div class="elementor-element elementor-element-04d2c3b elementor-widget elementor-widget-text-editor"
-											data-id="04d2c3b" data-element_type="widget"
-											data-widget_type="text-editor.default">
-											<p>With the ability to choose a loan amount of up to $60,000, LendingClub
-												offers fixed rates and a monthly repayment plan to fit within your
-												budget. We understand the importance of getting the money you need, so
-												we work to have funds disbursed to you quickly upon loan approval.</p>
-										</div>
-										<div class="elementor-element elementor-element-a71cc9c elementor-widget elementor-widget-button"
-											data-id="a71cc9c" data-element_type="widget"
-											data-widget_type="button.default">
-											<a class="elementor-button elementor-button-link elementor-size-sm"
-												href="#con">
-												<span class="elementor-button-content-wrapper">
-													<span class="elementor-button-text">Get In Touch </span>
-												</span>
-											</a>
-										</div>
-									</div>
-								</div>
-								<div id="e-n-tab-content-349261162" role="tabpanel"
-									aria-labelledby="e-n-tab-title-349261162" data-tab-index="2"
-									style="--n-tabs-title-order: 2;"
-									class=" elementor-element elementor-element-8493570 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child"
-									data-id="8493570" data-element_type="container">
-									<div class="elementor-element elementor-element-55214cd e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child"
-										data-id="55214cd" data-element_type="container">
-										<div class="elementor-element elementor-element-a232afc elementor-widget elementor-widget-image"
-											data-id="a232afc" data-element_type="widget"
-											data-widget_type="image.default">
-											<img decoding="async" width="1000" height="667"
-												src="wp-content/uploads/2025/12/11673.jpg"
-												class="attachment-large size-large wp-image-431" alt=""
-												srcset="https://steelblue-pony-610869.hostingersite.com/wp-content/uploads/2025/12/11673.jpg 1000w, https://steelblue-pony-610869.hostingersite.com/wp-content/uploads/2025/12/11673-300x200.jpg 300w, https://steelblue-pony-610869.hostingersite.com/wp-content/uploads/2025/12/11673-768x512.jpg 768w"
-												sizes="(max-width: 1000px) 100vw, 1000px" />
-										</div>
-									</div>
-									<div class="elementor-element elementor-element-71b2188 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child"
-										data-id="71b2188" data-element_type="container">
-										<div class="elementor-element elementor-element-cda0d26 elementor-widget elementor-widget-heading"
-											data-id="cda0d26" data-element_type="widget"
-											data-widget_type="heading.default">
-											<h2 class="elementor-heading-title elementor-size-default">Refinance and
-												drive away with savings</h2>
-										</div>
-										<div class="elementor-element elementor-element-658b337 elementor-widget elementor-widget-text-editor"
-											data-id="658b337" data-element_type="widget"
-											data-widget_type="text-editor.default">
-											<p>Put more money back in your pocket by refinancing your car loan with
-												LendingClub. There are no origination fees or prepayment penalties with
-												LendingClub auto loan refinancing, and checking your rate will not
-												impact your credit score.</p>
-										</div>
-										<div class="elementor-element elementor-element-cc0eedb elementor-widget elementor-widget-button"
-											data-id="cc0eedb" data-element_type="widget"
-											data-widget_type="button.default">
-											<a class="elementor-button elementor-button-link elementor-size-sm"
-												href="#con">
-												<span class="elementor-button-content-wrapper">
-													<span class="elementor-button-text">Get In Touch</span>
-												</span>
-											</a>
-										</div>
-									</div>
-								</div>
-								<div id="e-n-tab-content-349261163" role="tabpanel"
-									aria-labelledby="e-n-tab-title-349261163" data-tab-index="3"
-									style="--n-tabs-title-order: 3;"
-									class=" elementor-element elementor-element-7c76152 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child"
-									data-id="7c76152" data-element_type="container">
-									<div class="elementor-element elementor-element-b7ba44d e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child"
-										data-id="b7ba44d" data-element_type="container">
-										<div class="elementor-element elementor-element-3e27341 elementor-widget elementor-widget-image"
-											data-id="3e27341" data-element_type="widget"
-											data-widget_type="image.default">
-											<img loading="lazy" decoding="async" width="1000" height="667"
-												src="wp-content/uploads/2025/12/2149176487.jpg"
-												class="attachment-large size-large wp-image-18" alt=""
-												srcset="https://steelblue-pony-610869.hostingersite.com/wp-content/uploads/2025/12/2149176487.jpg 1000w, https://steelblue-pony-610869.hostingersite.com/wp-content/uploads/2025/12/2149176487-300x200.jpg 300w, https://steelblue-pony-610869.hostingersite.com/wp-content/uploads/2025/12/2149176487-768x512.jpg 768w"
-												sizes="(max-width: 1000px) 100vw, 1000px" />
-										</div>
-									</div>
-									<div class="elementor-element elementor-element-6dc5d5e e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child"
-										data-id="6dc5d5e" data-element_type="container">
-										<div class="elementor-element elementor-element-4b8c822 elementor-widget elementor-widget-heading"
-											data-id="4b8c822" data-element_type="widget"
-											data-widget_type="heading.default">
-											<h2 class="elementor-heading-title elementor-size-default">Level Up your
-												earnings with our bank accounts</h2>
-										</div>
-										<div class="elementor-element elementor-element-dd9359d elementor-widget elementor-widget-text-editor"
-											data-id="dd9359d" data-element_type="widget"
-											data-widget_type="text-editor.default">
-											<p>Our award-winning checking and savings products work as hard for your
-												money as you do. Whether it&#8217;s our rewards-earning <u>LevelUp
-													Checking</u> account or our interest-earning <u>LevelUp
-													Savings</u> account and <u>CDs</u>, we help you take your finances
-												to the next level.</p>
-										</div>
-										<div class="elementor-element elementor-element-9a5df6f elementor-widget elementor-widget-button"
-											data-id="9a5df6f" data-element_type="widget"
-											data-widget_type="button.default">
-											<a class="elementor-button elementor-button-link elementor-size-sm"
-												href="#con">
-												<span class="elementor-button-content-wrapper">
-													<span class="elementor-button-text">Get In Touch </span>
-												</span>
-											</a>
-										</div>
-									</div>
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
+		
+{{-- @php
+$loanTabs = cms_section('home','loan_tabs');
+$tabs = $loanTabs['tabs'] ?? [];
+@endphp --}}
+@php
+$loanTabs = cms_section('home','loan_tabs');
+$tabs = $loanTabs['tabs'] ?? [];
+@endphp
+
+<div class="elementor-element elementor-element-53a4037 loans e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-parent"
+    data-id="53a4037" data-element_type="container" id="loans"
+    data-settings='{"background_background":"classic"}'>
+
+    <div class="e-con-inner">
+        <div class="elementor-element e-active active-tab elementor-element-214ee24 e-n-tabs-mobile elementor-widget elementor-widget-n-tabs"
+            data-id="214ee24"
+            data-widget_type="nested-tabs.default">
+
+            <div class="e-n-tabs">
+
+                {{-- ================= TAB HEADINGS ================= --}}
+                <div class="e-n-tabs-heading" role="tablist">
+
+                    @foreach($tabs as $index => $tab)
+                    <button
+                        id="e-n-tab-title-{{ $index }}"
+                        class="e-n-tab-title elementor-animation-shrink {{ $loop->first ? 'active-tab' : '' }}"
+                        aria-selected="{{ $loop->first ? 'true' : 'false' }}"
+                        data-tab-index="{{ $index + 1 }}"
+                        role="tab">
+
+                        <span class="e-n-tab-title-text">
+                            {{ $tab['button_text'] ?? 'Tab' }}
+                        </span>
+                    </button>
+                    @endforeach
+
+                </div>
+
+                {{-- ================= TAB CONTENT ================= --}}
+                <div class="e-n-tabs-content">
+
+                    @foreach($tabs as $index => $tab)
+
+                    <div role="tabpanel"
+                        data-tab-index="{{ $index + 1 }}"
+                        class="{{ $loop->first ? 'e-active' : '' }} elementor-element elementor-element-6b76d12 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child">
+
+                        {{-- LEFT IMAGE (same structure) --}}
+                        <div class="elementor-element elementor-element-3e12ff0 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child">
+
+                            <div class="elementor-element elementor-element-bfce282 elementor-widget elementor-widget-image">
+                                @if(!empty($tab['image']))
+                                <img src="{{ $tab['image'] }}"
+                                     class="attachment-large size-large"
+                                     alt="">
+                                @endif
+                            </div>
+
+                        </div>
+
+                        {{-- RIGHT CONTENT (same structure) --}}
+                        <div class="elementor-element elementor-element-df41dec e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child">
+
+                            <div class="elementor-element elementor-element-9d83670 elementor-widget elementor-widget-heading">
+                                <h2 class="elementor-heading-title elementor-size-default">
+                                    {{ $tab['tab_title'] ?? '' }}
+                                </h2>
+                            </div>
+
+                            <div class="elementor-element elementor-element-04d2c3b elementor-widget elementor-widget-text-editor">
+                                {!! $tab['description'] ?? '' !!}
+                            </div>
+
+                            <div class="elementor-element elementor-element-a71cc9c elementor-widget elementor-widget-button">
+                                <a class="elementor-button elementor-button-link elementor-size-sm"
+                                   href="{{ $tab['button_link'] ?? '#' }}">
+                                    <span class="elementor-button-content-wrapper">
+                                        <span class="elementor-button-text">
+                                            {{ $tab['button_link'] ?? 'Get In Touch' }}
+                                        </span>
+                                    </span>
+                                </a>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    @endforeach
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
 			<div class="elementor-element elementor-element-ae04ce6 pro e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-parent"
 				data-id="ae04ce6" data-element_type="container" id="pro">
-				<div class="e-con-inner">
+				{{-- <div class="e-con-inner">
 					<div class="elementor-element elementor-element-22b0924 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child"
 						data-id="22b0924" data-element_type="container">
 						<div class="elementor-element elementor-element-a99570c elementor-hidden-desktop elementor-hidden-tablet elementor-widget elementor-widget-heading"
@@ -588,11 +511,122 @@ $about = cms_section('home','text','About');
 							</a>
 						</div>
 					</div>
-				</div>
+				</div> --}}
+
+@php
+$process = cms_section('home','loan_process');
+
+$slides = $process['slides'] ?? [];
+$features = $process['features'] ?? [];
+@endphp
+
+
+<div class="e-con-inner">
+
+    {{-- ================= LEFT SIDE (CAROUSEL) ================= --}}
+    <div class="elementor-element elementor-element-22b0924 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child">
+
+        {{-- MOBILE HEADING --}}
+        <div class="elementor-element elementor-element-a99570c elementor-hidden-desktop elementor-hidden-tablet elementor-widget elementor-widget-heading">
+            <h2 class="elementor-heading-title elementor-size-default">
+                {{ $process['heading'] ?? '' }}
+            </h2>
+        </div>
+
+        {{-- IMAGE CAROUSEL --}}
+        <div class="elementor-element elementor-element-3e42c76 elementor-arrows-position-inside elementor-pagination-position-outside elementor-widget elementor-widget-image-carousel">
+
+            <div class="elementor-image-carousel-wrapper swiper">
+                <div class="elementor-image-carousel swiper-wrapper">
+
+                    @foreach($slides as $slide)
+                    <div class="swiper-slide">
+                        <figure class="swiper-slide-inner">
+                            <img class="swiper-slide-image"
+                                 src="{{ $slide['image'] ?? '' }}"
+                                 alt="">
+                        </figure>
+                    </div>
+                    @endforeach
+
+                </div>
+
+                {{-- arrows + pagination untouched --}}
+                <div class="elementor-swiper-button elementor-swiper-button-prev"></div>
+                <div class="elementor-swiper-button elementor-swiper-button-next"></div>
+                <div class="swiper-pagination"></div>
+
+            </div>
+        </div>
+    </div>
+
+
+    {{-- ================= RIGHT SIDE (FEATURE LIST) ================= --}}
+    <div class="elementor-element elementor-element-61e1ed6 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child">
+
+        {{-- DESKTOP HEADING --}}
+        <div class="elementor-element elementor-element-5a5f878 elementor-hidden-mobile elementor-widget elementor-widget-heading">
+            <h2 class="elementor-heading-title elementor-size-default">
+                {{ $process['heading'] ?? '' }}
+            </h2>
+        </div>
+
+        <div class="elementor-element elementor-element-4074b8c wpr-feature-list-left wpr-feature-list-square wpr-feature-list-line-yes elementor-widget elementor-widget-wpr-feature-list">
+            <div class="wpr-feature-list-wrap">
+                <ul class="wpr-feature-list">
+
+                    @foreach($features as $feature)
+                    <li class="wpr-feature-list-item">
+                        <div class="wpr-feature-list-icon-wrap">
+                            <span class="wpr-feature-list-line"></span>
+                            <div class="wpr-feature-list-icon-inner-wrap">
+                                {{-- same SVG untouched --}}
+                                <svg aria-hidden="true"
+                                     class="e-font-icon-svg e-fas-angle-double-down"
+                                     viewBox="0 0 320 512">
+                                    <path d="M143 256.3L7 120.3c-9.4-9.4-9.4-24.6 0-33.9l22.6-22.6c9.4-9.4 24.6-9.4 33.9 0l96.4 96.4 96.4-96.4c9.4-9.4 24.6-9.4 33.9 0L313 86.3c9.4 9.4 9.4 24.6 0 33.9l-136 136c-9.4 9.5-24.6 9.5-34 .1zm34 192l136-136c9.4-9.4 9.4-24.6 0-33.9l-22.6-22.6c-9.4-9.4-24.6-9.4-33.9 0L160 352.1l-96.4-96.4c-9.4-9.4-24.6-9.4-33.9 0L7 278.3c-9.4 9.4-9.4 24.6 0 33.9l136 136c9.4 9.5 24.6 9.5 34 .1z"/>
+                                </svg>
+                            </div>
+                        </div>
+
+                        <div class="wpr-feature-list-content-wrap">
+                            <h2 class="wpr-feature-list-title">
+                                <a class="wpr-feature-list-url">
+                                    {{ $feature['title'] ?? '' }}
+                                </a>
+                            </h2>
+
+                            <p class="wpr-feature-list-description">
+                                {{ $feature['description'] ?? '' }}
+                            </p>
+                        </div>
+                    </li>
+                    @endforeach
+
+                </ul>
+            </div>
+        </div>
+
+        {{-- BUTTON --}}
+        <div class="elementor-element elementor-element-7ee3e6c elementor-mobile-align-center elementor-widget elementor-widget-button">
+            <a class="elementor-button elementor-button-link elementor-size-sm"
+               href="{{ $process['button_link'] ?? '#' }}">
+                <span class="elementor-button-content-wrapper">
+                    <span class="elementor-button-text">
+                        {{ $process['button_text'] ?? '' }}
+                    </span>
+                </span>
+            </a>
+        </div>
+
+    </div>
+</div>
+
+
 			</div>
 			<div class="elementor-element elementor-element-cc8d63c e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-parent"
 				data-id="cc8d63c" data-element_type="container">
-				<div class="e-con-inner">
+				{{-- <div class="e-con-inner">
 					<div class="elementor-element elementor-element-2ceb5e9 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child"
 						data-id="2ceb5e9" data-element_type="container">
 						<div class="elementor-element elementor-element-1fbf9b8 elementor-widget elementor-widget-heading"
@@ -618,7 +652,98 @@ $about = cms_section('home','text','About');
 								sizes="(max-width: 1024px) 100vw, 1024px" />
 						</div>
 					</div>
-				</div>
+				</div> --}}
+
+@php
+$bank = cms_section('home','bank_smart');
+$images = $bank['images'] ?? [];
+@endphp
+
+<div class="e-con-inner">
+
+    <div class="elementor-element elementor-element-2ceb5e9 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child"
+        data-id="2ceb5e9" data-element_type="container">
+
+        <div class="elementor-element elementor-element-1fbf9b8 elementor-widget elementor-widget-heading"
+            data-id="1fbf9b8" data-element_type="widget">
+
+            <h2 class="elementor-heading-title elementor-size-default">
+                {{ $bank['heading'] ?? '' }}
+            </h2>
+
+        </div>
+
+        <div class="elementor-element elementor-element-6713294 elementor-widget elementor-widget-text-editor"
+            data-id="6713294" data-element_type="widget">
+
+            {!! $bank['description'] ?? '' !!}
+
+        </div>
+
+    </div>
+
+
+    <div class="elementor-element elementor-element-f80cb8f e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child"
+        data-id="f80cb8f" data-element_type="container">
+
+        <div class="elementor-element elementor-element-9244693 elementor-widget elementor-widget-image"
+            data-id="9244693" data-element_type="widget">
+
+            <div class="bank-awards-wrapper">
+                @foreach($images as $img)
+                    @if(!empty($img['image']))
+                        <img src="{{ $img['image'] }}" alt="">
+                    @endif
+                @endforeach
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+{{-- 
+<style>
+	/* .bank-awards-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.bank-awards-wrapper img {
+    height: 150px;          /* Same fixed height */
+    width: 160px;           /* Same fixed width */
+    object-fit: contain;    /* Important */
+} */
+.bank-awards-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 40px;
+    flex-wrap: nowrap;          /* ❗ Important */
+}
+
+.bank-awards-wrapper img {
+    height: 140px;
+    width: auto;
+    object-fit: contain;
+    flex-shrink: 0;             /* ❗ Prevent shrink */
+}
+
+/* Mobile responsive */
+@media(max-width:768px){
+    .bank-awards-wrapper {
+        justify-content: center;
+    }
+
+    .bank-awards-wrapper img {
+        max-height: 90px;
+    }
+}
+
+</style> --}}
+				
 			</div>
 			<div class="elementor-element elementor-element-96d8e33 e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-parent"
 				data-id="96d8e33" data-element_type="container"

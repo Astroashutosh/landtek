@@ -187,6 +187,64 @@ return [
     ]
 ],
 
+'loan_tabs' => [
+    'label' => 'Loans Tabs Section',
+    'fields' => [
+        'role' => ['type' => 'text'],
+
+        'tabs' => [
+            'type' => 'repeater',
+            'fields' => [
+                'tab_title' => ['type' => 'text'],
+                'image' => ['type' => 'image'],
+                'heading' => ['type' => 'text'],
+                'description' => ['type' => 'editor'],
+                'button_text' => ['type' => 'text'],
+                'button_link' => ['type' => 'text'],
+            ]
+        ]
+    ]
+],
+
+'loan_process' => [
+    'label' => 'Loan Process Section',
+    'fields' => [
+
+        'heading' => ['type'=>'text'],
+
+        'slides' => [
+            'type' => 'repeater',
+            'fields' => [
+                'image' => ['type'=>'image']
+            ]
+        ],
+
+        'features' => [
+            'type' => 'repeater',
+            'fields' => [
+                'title' => ['type'=>'text'],
+                'description' => ['type'=>'textarea']
+            ]
+        ],
+
+        'button_text' => ['type'=>'text'],
+        'button_link' => ['type'=>'text'],
+    ]
+],
+'bank_smart' => [
+    'label' => 'Bank Smarter Section',
+    'fields' => [
+        'heading' => ['type'=>'text'],
+        'description' => ['type'=>'editor'],
+
+        'images' => [
+            'type' => 'repeater',
+            'fields' => [
+                'image' => ['type'=>'image']
+            ]
+        ],
+    ]
+],
 'exterior_ladder' => [
   'label' => 'Exterior Protection (Comparison Slider)',
   'fields' => [
